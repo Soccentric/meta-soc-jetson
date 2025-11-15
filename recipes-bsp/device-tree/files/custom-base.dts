@@ -1,0 +1,8 @@
+/* Custom base device tree for NVIDIA Jetson */
+/dts-v1/;
+
+/ {
+    compatible = "custom,jetson";
+    
+    /* Add your device tree nodes here */
+};

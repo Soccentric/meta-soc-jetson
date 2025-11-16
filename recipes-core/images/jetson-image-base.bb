@@ -50,4 +50,4 @@ IMAGE_INSTALL:append = " \
 # Password: root
 EXTRA_USERS_PARAMS = "usermod -P root root;"
 
-COMPATIBLE_MACHINE = "jetson-xavier-nx-devkit"
+COMPATIBLE_MACHINE = "clara-agx-xavier-devkit|jetson-agx-orin-devkit|jetson-agx-orin-devkit-industrial|jetson-agx-xavier-devkit|jetson-agx-xavier-industrial|jetson-orin-nano-devkit|jetson-orin-nano-devkit-nvme|jetson-xavier-nx-devkit|jetson-xavier-nx-devkit-emmc|p3509-a02-p3767-0000|p3737-0000-p3701-0004|p3737-0000-p3701-0005|p3768-0000-p3767-0000|p3768-0000-p3767-0001|p3768-0000-p3767-0004"

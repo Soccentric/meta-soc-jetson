@@ -9,7 +9,7 @@ LINUX_VERSION = "6.10"
 LINUX_VERSION_EXTENSION = "-custom-jetson"
 
 # Placeholder GitHub repository - update with your actual repo
-SRC_URI = "git://github.com/YOUR-ORG/linux-jetson.git;protocol=https;branch=main"
+SRC_URI = "git://github.com/soccentric/linux-jetson.git;protocol=https;branch=main"
 SRCREV = "${AUTOREV}"
 
 S = "${WORKDIR}/git"
@@ -30,4 +30,4 @@ do_configure:prepend() {
     fi
 }
 
-COMPATIBLE_MACHINE = "jetson-xavier-nx-devkit"
+COMPATIBLE_MACHINE = "jetson-xavier-nx-devkit-custom"

@@ -8,7 +8,7 @@ inherit uboot-config
 DEPENDS += "bison-native flex-native"
 
 # Placeholder GitHub repository - update with your actual repo
-SRC_URI = "git://github.com/YOUR-ORG/u-boot-jetson.git;protocol=https;branch=main"
+SRC_URI = "git://github.com/soccentric/u-boot-jetson.git;protocol=https;branch=main"
 SRCREV = "${AUTOREV}"
 
 S = "${WORKDIR}/git"
@@ -17,7 +17,7 @@ S = "${WORKDIR}/git"
 UBOOT_CONFIG ?= "default"
 UBOOT_CONFIG[default] = "jetson_defconfig"
 
-COMPATIBLE_MACHINE = "jetson-xavier-nx-devkit"
+COMPATIBLE_MACHINE = "jetson-xavier-nx-devkit-custom"
 
 do_compile:prepend() {
     export DEVICE_TREE="${UBOOT_DEVICETREE}"
